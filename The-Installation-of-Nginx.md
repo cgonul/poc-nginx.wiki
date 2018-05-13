@@ -14,11 +14,11 @@ $ yum install nginx
 $ service nginx start
 ```
 
-The configuration file exists in the following location `$ ls -l /etc/nginx`
+The configuration file exists in the following location: `$ ls -l /etc/nginx`
 
-For checking Ubuntu version `$ cat /etc/lsb-relase`
+For checking Ubuntu version: `$ cat /etc/lsb-relase`
 
-For building Nginx from source and adding modules
+For building Nginx from source and for adding modules you can use:
 ```
 $ apt-get update
 $ apt-get install build-essential
@@ -32,13 +32,13 @@ $ make install
 $ nginx
 ```
 
-For adding Nginx as a service.
+For adding Nginx as a service:
 ```
 $ git clone https://github.com/Fleshgrinder/nginx-sysvinit-script.git
 $ cd nginx-sysvinit-script
 $ make
-# make unistall
+# make uninstall
 ```
 
-Updating Nginx is easy. Just download the new package configure it like above make and install it. After that:
+Updating Nginx is easy. Just download the new package. Configure it like above. Make and install it. After that:
 `$ service nginx reload`
